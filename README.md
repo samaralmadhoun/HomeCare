@@ -10,8 +10,6 @@ HomeCare is a modern and responsive website for home cleaning and maintenance se
 - Services page.
 - Online booking page.
 - Contact page.
-- Responsive navigation bar.
-- Scroll animations using AOS.
 - User-friendly interface.
 
 ## Technologies Used
@@ -19,6 +17,5 @@ HomeCare is a modern and responsive website for home cleaning and maintenance se
 - React.js
 - TypeScript
 - Tailwind CSS
-- Lucide React
 
 Live demo: https://homecare-2.netlify.app/
